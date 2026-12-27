@@ -1,0 +1,27 @@
+:root { color-scheme: light dark; --bg:#fff; --fg:#16201f; --dim:#5b6b69; --line:#d9e0df; --soft:#f1f5f4; --accent:#0f766e; --on:#fff; }
+@media (prefers-color-scheme: dark) { :root { --bg:#141a1a; --fg:#e6eceb; --dim:#97a7a5; --line:#2c3636; --soft:#1c2424; --accent:#5eccc0; --on:#0b1413; } }
+* { box-sizing: border-box; }
+body { width: 470px; margin: 0; padding: 14px; background: var(--bg); color: var(--fg); font: 13px/1.45 system-ui, sans-serif; }
+h1 { margin: 0; font-size: 16px; overflow-wrap: anywhere; }
+header { display: flex; gap: 12px; align-items: flex-start; justify-content: space-between; }
+#switch { display: flex; gap: 6px; align-items: center; cursor: pointer; font-weight: 600; }
+#on { appearance: none; width: 34px; height: 20px; margin: 0; border-radius: 10px; background: var(--dim); position: relative; cursor: pointer; }
+#on::after { content: ""; position: absolute; top: 3px; left: 3px; width: 14px; height: 14px; border-radius: 50%; background: var(--bg); }
+#on:checked { background: var(--accent); }
+#on:checked::after { left: 17px; }
+#on:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+#reload { margin-top: 10px; }
+p { margin: 0; color: var(--dim); }
+#message { margin-top: 10px; }
+#tabs { display: flex; flex-wrap: wrap; gap: 4px; margin: 12px 0 8px; }
+button { font: inherit; color: var(--fg); background: var(--soft); border: 1px solid var(--line); border-radius: 6px; padding: 5px 9px; cursor: pointer; white-space: nowrap; }
+button:disabled { opacity: .45; cursor: default; }
+button:focus-visible, pre:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+#tabs button[aria-selected="true"], .primary { background: var(--accent); border-color: var(--accent); color: var(--on); }
+pre { margin: 0; height: 290px; overflow: auto; padding: 10px; background: var(--soft); border: 1px solid var(--line); border-radius: 6px; font: 12px/1.6 ui-monospace, Menlo, monospace; white-space: pre-wrap; overflow-wrap: anywhere; }
+#offer { margin-top: 12px; display: grid; gap: 6px; }
+#pick { width: 100%; margin-top: 12px; padding: 5px; font: inherit; color: var(--fg); background: var(--soft); border: 1px solid var(--line); border-radius: 6px; }
+[hidden] { display: none !important; }
+#note { margin-top: 8px; color: var(--fg); }
+footer { display: flex; gap: 8px; margin-top: 10px; }
+footer .primary { flex: 1; }

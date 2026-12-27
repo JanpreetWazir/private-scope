@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<title>Private Scope</title>
+<link rel="stylesheet" href="popup.css">
+<header>
+  <div>
+    <h1 id="program">Private Scope</h1>
+    <p id="platform"></p>
+  </div>
+  <label id="switch"><input type="checkbox" role="switch" id="on"> <span id="state">Off</span></label>
+</header>
+<p id="message" role="status"></p>
+<button id="reload" hidden>Reload this page</button>
+<div id="offer" hidden></div>
+<main id="main" hidden>
+  <select id="pick" aria-label="Program" hidden></select>
+  <nav id="tabs" role="tablist"></nav>
+  <pre id="list" tabindex="0"></pre>
+  <p id="note" hidden></p>
+  <footer>
+    <button id="copy" class="primary">Copy</button>
+    <button id="save">Save .txt</button>
+  </footer>
+</main>
+<script src="parse.js"></script>
+<script src="popup.js"></script>
+</html>

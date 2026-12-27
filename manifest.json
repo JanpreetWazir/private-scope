@@ -1,0 +1,12 @@
+{
+  "manifest_version": 3,
+  "name": "Private Scope",
+  "version": "1.4.2",
+  "description": "Open a bug bounty program and get its scope as a clean list. HackerOne, Bugcrowd, Intigriti and YesWeHack.",
+  "minimum_chrome_version": "111",
+  "icons": { "16": "icons/16.png", "48": "icons/48.png", "128": "icons/128.png" },
+  "action": { "default_popup": "popup.html", "default_title": "Private Scope" },
+  "background": { "service_worker": "background.js" },
+  "permissions": ["storage", "scripting"],
+  "host_permissions": ["https://hackerone.com/*", "https://bugcrowd.com/*", "https://app.intigriti.com/*", "https://yeswehack.com/*"]
+}
